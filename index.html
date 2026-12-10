@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beat Grid (v0.1)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="audio.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Beat Grid</h1>
+    <div class="controls">
+      <label for="tempo">BPM</label>
+      <input id="tempo" type="number" min="60" max="180" value="120">
+      <button id="play" type="button">Play</button>
+      <button id="stop" type="button" disabled>Stop</button>
+    </div>
+    <table id="grid">
+      <thead><tr id="step-numbers"><th>Track</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p id="status">Ready.</p>
+  </main>
+</body>
+</html>

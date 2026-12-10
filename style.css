@@ -1,0 +1,38 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem;
+  background: #f6f7f4;
+  color: #1f2624;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+table {
+  border-spacing: 4px;
+}
+
+th:first-child {
+  text-align: left;
+  padding-right: 0.75rem;
+}
+
+.step {
+  width: 2.2rem;
+  height: 2.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hit {
+  background: #cbe8de;
+}
+
+.accent {
+  background: #245b4c;
+  color: #fff;
+}
